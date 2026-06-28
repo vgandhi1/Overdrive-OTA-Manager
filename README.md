@@ -1,3 +1,5 @@
+> **⚠️ Archived (2026-06-28)** — Folded into [**automotive-ota-security**](https://github.com/vgandhi1/automotive-ota-security). See [ARCHIVED.md](./ARCHIVED.md).
+
 # Overdrive OTA Manager
 
 Enterprise-style **fleet OTA orchestration** platform: control plane (NATS), data plane (S3-compatible object storage + presigned HTTPS downloads), Go orchestrator, and a React command center. Product intent and phased delivery live under `plan docs/` and `plan-docs/`.
